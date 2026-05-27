@@ -1,0 +1,6 @@
+{
+  "name": "AI Chest X-Ray & MRI Diagnosis Assistant",
+  "description": "An industry-standard diagnostic platform that performs abnormality detection, multi-label classification, MRI tumor segmentation, and generates clinical radiology reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
